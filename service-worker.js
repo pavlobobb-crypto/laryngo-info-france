@@ -1,4 +1,4 @@
-const CACHE_NAME = "laryngo-info-france-v118";
+const CACHE_NAME = "laryngo-info-france-v119";
 
 const URLS_TO_CACHE = [
   "./",
