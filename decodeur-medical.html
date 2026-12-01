@@ -1461,3 +1461,34 @@ Tube médical placé dans une trachéotomie afin de maintenir l'ouverture des vo
 </p>
 
 </div>
+</div>
+
+</main>
+
+<script>
+
+const searchInput = document.getElementById('searchInput');
+
+searchInput.addEventListener('keyup', function() {
+
+const value = this.value.toLowerCase();
+
+document.querySelectorAll('.terme').forEach(card => {
+
+card.style.display =
+card.textContent.toLowerCase().includes(value)
+? 'block'
+: 'none';
+
+});
+
+});
+
+</script>
+
+<a href="#" id="backToTop" aria-label="Retour en haut de la page">
+⬆
+</a>
+
+</body>
+</html>
