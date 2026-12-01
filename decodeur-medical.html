@@ -1,1 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🗝️ Décodeur médical - Laryngo Info France</title>
+<link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+
+<div class="hero">
+<h1>🗝️ Décodeur médical</h1>
+
+<p>
+Rechercher et comprendre les termes médicaux utilisés dans les comptes-rendus,
+les bilans ORL, les examens d'imagerie, les rapports opératoires et
+les documents relatifs au cancer du larynx.
+</p>
+</div>
+
+<main>
+
+<input
+type="text"
+id="searchInput"
+placeholder="🔎 Rechercher un terme médical..."
+style="width:100%;padding:14px;border-radius:10px;margin-bottom:20px;font-size:16px;"
+>
+
+<div class="grid" id="lexique">
+<div class="card terme">
+<h2>Larynx</h2>
+<p>
+Organe fibro-cartilagineux situé entre le pharynx et la trachée.
+Il contient les cordes vocales et intervient dans la respiration,
+la phonation et la protection des voies respiratoires pendant la déglutition.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Glotte</h2>
+<p>
+Partie centrale du larynx comprenant les cordes vocales vraies
+et l'espace situé entre elles.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Sus-glotte</h2>
+<p>
+Région du larynx située au-dessus des cordes vocales comprenant notamment
+l'épiglotte et les bandes ventriculaires.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Sous-glotte</h2>
+<p>
+Partie du larynx comprise entre les cordes vocales et la trachée.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Carcinome épidermoïde</h2>
+<p>
+Tumeur maligne développée à partir des cellules épithéliales pavimenteuses.
+Il s'agit de la forme histologique la plus fréquente du cancer du larynx.
+</p>
+</div> 
+<div class="card terme">
+<h2>Biopsie</h2>
+<p>
+Prélèvement d'un fragment de tissu destiné à être analysé
+au microscope par un anatomopathologiste.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Anatomopathologie</h2>
+<p>
+Spécialité médicale étudiant les cellules et les tissus afin
+de déterminer la nature d'une lésion.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Dysplasie</h2>
+<p>
+Anomalie du développement et de la maturation des cellules pouvant
+constituer une lésion précancéreuse.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Carcinome in situ</h2>
+<p>
+Prolifération de cellules cancéreuses limitée à l'épithélium sans franchissement
+de la membrane basale.
+</p>
+</div>
+
+<div class="card terme">
+<h2>Métastase</h2>
+<p>
+Implantation de cellules cancéreuses à distance de la tumeur initiale,
+dans un autre organe ou tissu.
+</p>
+</div> 
+</div>
+
+</main>
+
+<script>
+
+const searchInput = document.getElementById('searchInput');
+
+searchInput.addEventListener('keyup', function() {
+
+const value = this.value.toLowerCase();
+
+document.querySelectorAll('.terme').forEach(card => {
+
+card.style.display =
+card.textContent.toLowerCase().includes(value)
+? 'block'
+: 'none';
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
