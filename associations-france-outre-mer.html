@@ -1,6 +1,245 @@
 <hr>
 
+<style>
+
+/* ==========================
+   PAGE OUTRE-MER
+========================== */
+
+.outremer-page{
+    background:#f7f1e8;
+    color:#35261d;
+    padding:20px;
+}
+
+/* HERO */
+
+.outremer-hero{
+    background:linear-gradient(
+        135deg,
+        #c96b4b 0%,
+        #e0a15d 55%,
+        #f4d9a6 100%
+    );
+    color:#000;
+    text-align:center;
+    padding:40px 25px;
+    border-radius:18px;
+    margin-bottom:30px;
+    box-shadow:0 4px 18px rgba(0,0,0,.12);
+}
+
+.outremer-hero h1{
+    color:#4a2a1a;
+    margin:0 0 15px 0;
+}
+
+.outremer-hero p{
+    max-width:800px;
+    margin:auto;
+}
+
+/* BLOCS */
+
+.sources-box,
+.medical-box,
+.highlight-box,
+.gallery-v2-introduction{
+    padding:25px;
+    border-radius:16px;
+    margin:25px 0;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.sources-box{
+    background:#f4efff;
+    border-left:8px solid #6b5b95;
+}
+
+.medical-box{
+    background:#eef6ef;
+    border-left:8px solid #6f9c77;
+}
+
+.highlight-box{
+    background:#fff2e1;
+    border-left:8px solid #c96b4b;
+}
+
+.gallery-v2-introduction{
+    background:#f4eadc;
+    border-left:8px solid #d7a34b;
+}
+
+/* TITRES */
+
+.sources-box h2,
+.medical-box h3,
+.highlight-box h3,
+.gallery-v2-introduction h3{
+    color:#4a2a1a;
+    margin-top:0;
+}
+
+/* TEXTE */
+
+.outremer-page p,
+.outremer-page li{
+    color:#35261d;
+    line-height:1.8;
+}
+
+/* LISTES */
+
+.medical-box ul,
+.highlight-box ul{
+    background:#fffdf8;
+    border-radius:12px;
+    padding:20px 20px 20px 40px;
+}
+
+.medical-box li::marker{
+    color:#6f9c77;
+}
+
+.highlight-box li::marker{
+    color:#c96b4b;
+}
+
+/* ENCADRÉ INFO */
+
+.notice-outremer{
+    background:#fff0de;
+    border:3px solid #b00020;
+    border-radius:14px;
+    padding:20px;
+    margin:25px 0;
+}
+
+.notice-outremer h3{
+    color:#b00020;
+    margin-top:0;
+}
+
+/* LIENS */
+
+a{
+    color:#1b436b;
+}
+
+a:hover{
+    color:#2f5d8c;
+}
+
+a:focus{
+    outline:3px solid #2f5d8c;
+    outline-offset:3px;
+}
+
+/* BOUTONS */
+
+.resources-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:20px;
+}
+
+.button{
+    display:inline-block;
+    padding:14px 22px;
+    background:#f3cf65;
+    color:#3a2514 !important;
+    border:2px solid #bf9440;
+    border-radius:10px;
+    font-weight:bold;
+    text-decoration:none;
+    transition:.2s;
+}
+
+.button:hover{
+    background:#f7da82;
+    color:#3a2514 !important;
+    transform:translateY(-2px);
+    text-decoration:none;
+}
+
+.button:focus{
+    outline:3px solid #2f5d8c;
+    outline-offset:3px;
+}
+
+/* SÉPARATEUR */
+
+hr{
+    border:none;
+    border-top:2px solid #d7a34b;
+    margin:35px 0;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+    .outremer-page{
+        padding:15px;
+    }
+
+    .outremer-hero{
+        padding:25px 15px;
+    }
+
+    .resources-links{
+        display:block;
+    }
+
+    .button{
+        display:block;
+        width:100%;
+        text-align:center;
+        margin:8px 0;
+    }
+
+    .sources-box,
+    .medical-box,
+    .highlight-box,
+    .gallery-v2-introduction{
+        padding:20px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .outremer-hero h1{
+        font-size:1.6rem;
+    }
+
+    .sources-box h2{
+        font-size:1.5rem;
+    }
+
+    .medical-box h3,
+    .highlight-box h3,
+    .gallery-v2-introduction h3{
+        font-size:1.2rem;
+    }
+
+}
+
+</style>
+
 <section class="outremer-page">
+
+    <div class="outremer-hero">
+        <h1>🌴 Accompagnement des patients laryngectomisés en Outre-mer</h1>
+
+        <p>
+            Informations, soutien associatif, rééducation vocale,
+            documentation spécialisée et ressources disponibles
+            pour les patients et leurs proches.
+        </p>
+    </div>
 
     <div class="sources-box" id="outremer">
 
@@ -56,6 +295,18 @@
 
     </div>
 
+    <div class="notice-outremer">
+
+        <h3>ℹ️ Information importante</h3>
+
+        <p>
+            Même en l'absence d'association locale, les ressources nationales
+            et les structures spécialisées restent accessibles à distance par
+            téléphone, courrier électronique ou téléconsultation selon les situations.
+        </p>
+
+    </div>
+
     <div class="gallery-v2-introduction">
 
         <h3>📚 Ressources nationales</h3>
@@ -107,192 +358,3 @@
     </div>
 
 </section>
-/* ==========================
-   PAGE OUTRE-MER
-========================== */
-
-.outremer-page{
-    background:#f7f1e8;
-    color:#35261d;
-}
-
-/* ==========================
-   BLOCS
-========================== */
-
-.sources-box,
-.medical-box,
-.highlight-box,
-.gallery-v2-introduction{
-    padding:24px;
-    border-radius:16px;
-    margin:25px 0;
-    box-shadow:0 4px 12px rgba(0,0,0,.08);
-}
-
-/* OUTRE-MER */
-
-.sources-box{
-    background:#f4efff;
-    border-left:8px solid #6b5b95;
-}
-
-/* MÉDICAL */
-
-.medical-box{
-    background:#eef6ef;
-    border-left:8px solid #6f9c77;
-}
-
-/* TERRITOIRES */
-
-.highlight-box{
-    background:#fff2e1;
-    border-left:8px solid #c96b4b;
-}
-
-/* RESSOURCES */
-
-.gallery-v2-introduction{
-    background:#f4eadc;
-    border-left:8px solid #d7a34b;
-}
-
-/* ==========================
-   TITRES
-========================== */
-
-.sources-box h2,
-.medical-box h3,
-.highlight-box h3,
-.gallery-v2-introduction h3{
-    color:#4a2a1a;
-    margin-top:0;
-}
-
-/* ==========================
-   TEXTE
-========================== */
-
-.outremer-page p,
-.outremer-page li{
-    color:#35261d;
-    line-height:1.8;
-}
-
-/* ==========================
-   LISTES
-========================== */
-
-.medical-box li::marker{
-    color:#6f9c77;
-}
-
-.highlight-box li::marker{
-    color:#c96b4b;
-}
-
-/* ==========================
-   LIENS
-========================== */
-
-a{
-    color:#1b436b;
-}
-
-a:hover{
-    color:#2f5d8c;
-}
-
-a:focus{
-    outline:3px solid #2f5d8c;
-    outline-offset:3px;
-}
-
-/* ==========================
-   BOUTONS
-========================== */
-
-.resources-links{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-    margin-top:20px;
-}
-
-.button{
-    display:inline-block;
-    padding:14px 22px;
-
-    background:#f3cf65;
-    color:#3a2514;
-
-    border:2px solid #bf9440;
-    border-radius:10px;
-
-    font-weight:bold;
-    text-decoration:none;
-
-    transition:.2s;
-}
-
-.button:hover{
-    background:#f7da82;
-    color:#3a2514;
-    transform:translateY(-2px);
-}
-
-.button:focus{
-    outline:3px solid #2f5d8c;
-    outline-offset:3px;
-}
-
-/* ==========================
-   SÉPARATEUR
-========================== */
-
-hr{
-    border:0;
-    border-top:2px solid #d7a34b;
-    margin:35px 0;
-}
-
-/* ==========================
-   MOBILE
-========================== */
-
-@media (max-width:768px){
-
-    .sources-box,
-    .medical-box,
-    .highlight-box,
-    .gallery-v2-introduction{
-        padding:20px;
-    }
-
-    .resources-links{
-        display:block;
-    }
-
-    .button{
-        display:block;
-        width:100%;
-        margin:8px 0;
-        text-align:center;
-    }
-
-}
-
-@media (max-width:480px){
-
-    .sources-box h2{
-        font-size:1.5rem;
-    }
-
-    .medical-box h3,
-    .highlight-box h3,
-    .gallery-v2-introduction h3{
-        font-size:1.2rem;
-    }
-
-}
