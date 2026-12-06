@@ -24,16 +24,16 @@ body{
 ========================== */
 
 .hero{
-    background:linear-gradient(
-        135deg,
-        #c96b4b 0%,
-        #e0a15d 55%,
-        #f4d9a6 100%
-    );
-   color:#000000;
+    background:none;
+    padding:0;
+    margin:0;
     text-align:center;
-    padding:60px 20px;
-    box-shadow:0 4px 18px rgba(0,0,0,0.10);
+}
+
+.hero-banner{
+    width:100%;
+    display:block;
+    margin:auto;
 }
 
 .hero h1{
