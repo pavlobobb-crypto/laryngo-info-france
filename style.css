@@ -35,13 +35,7 @@ body{
     padding:60px 20px;
     box-shadow:0 4px 18px rgba(0,0,0,0.10);
 }
-.hero-banner{
-    width:500px;
-    max-width:90%;
-    height:auto;
-    display:block;
-    margin:auto;
-}
+
 .hero h1{
     color:#000000;
     font-size:2.4rem;
