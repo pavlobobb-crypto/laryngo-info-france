@@ -715,18 +715,16 @@ word-break:normal;
 @media (max-width:480px){
 
 .message-central{
-
-font-size:1rem;
-line-height:1.4;
-
-padding:15px;
+    font-size:1rem;
+    line-height:1.4;
+    padding:15px;
+}
 
 }
 
 /* ==========================
    BANNIERE PRINCIPALE
 ========================== */
-
 .hero-banner{
     margin-bottom:25px;
 }
