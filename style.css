@@ -728,16 +728,11 @@ padding:15px;
 ========================== */
 
 .hero-banner{
-    max-width:1100px;
-    margin:20px auto;
-    overflow:hidden;
-    border-radius:14px;
+    margin-bottom:25px;
 }
 
 .hero-banner img{
     width:100%;
-    height:auto;
     display:block;
     border-radius:14px;
 }
-
