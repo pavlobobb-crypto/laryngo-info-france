@@ -731,13 +731,14 @@ padding:15px;
     width:100%;
     overflow:hidden;
     margin:0;
+    padding:0;
 }
 
 .hero-banner img{
     display:block;
     width:100%;
-max-height:250px;
-   object-fit:cover;
+    height:220px;
+    object-fit:cover;
     object-position:center;
     border-radius:0;
 }
