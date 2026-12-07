@@ -751,3 +751,43 @@ padding:15px;
 }
 
 }
+/* ==========================
+   OPTIMISATION MOBILE
+========================== */
+
+@media (max-width:768px){
+
+    main{
+        padding:15px;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .button{
+        width:100%;
+        text-align:center;
+        box-sizing:border-box;
+    }
+
+    .card{
+        padding:18px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.5rem;
+    }
+
+    h3{
+        font-size:1.2rem;
+    }
+
+    .hero-banner img{
+        border-radius:10px;
+    }
+}
