@@ -724,3 +724,17 @@ padding:15px;
 }
 
 }
+.hero-banner{
+    width:100%;
+    margin:0;
+    padding:0;
+}
+
+.hero-banner img{
+    display:block;
+    width:100%;
+    max-width:1920px;
+    height:auto;
+    margin:0 auto;
+    border-radius:0;
+}
