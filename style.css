@@ -735,10 +735,9 @@ padding:15px;
 }
 
 .hero-banner img{
-    display:block;
     width:100%;
     height:auto;
+    display:block;
     border-radius:14px;
 }
-
 
